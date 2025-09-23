@@ -1,6 +1,6 @@
 {
 	"name": "scriptorium",
-	"version": "0.0.1",
+	"version": "0.1.0-alpha",
 	"description": "A simple plugin to manage writing projects in Obsidian.",
 	"main": "main.js",
 	"scripts": {
