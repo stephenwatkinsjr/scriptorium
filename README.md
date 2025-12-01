@@ -1,3 +1,9 @@
+# Scriptorium
+Scriptorium is an Obsidian plugin for authors, for managing and tracking progress on writing projects. Set up and define Writing Projects (which can be anything from a short story to a novel and beyond), and track progress on those projects.
+
+Scriptorium stores writing progress as individual markdown notes in your vault, recording writing session start and stop times and word counts as frontmatter fields.
+
+
 # Obsidian Sample Plugin
 
 This is a sample plugin for Obsidian (https://obsidian.md).
